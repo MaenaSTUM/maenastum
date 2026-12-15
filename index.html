@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171717">
+  <meta name="description" content="Portfolio de Maëna STUM, artiste 3D généraliste spécialisée en Game Art.">
+  <title>Maëna STUM | 3D Generalist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/main.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <a href="#accueil" class="logo">Maëna <span>STUM.</span></a>
+  <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
+  <nav class="main-nav">
+    <a href="#accueil" class="nav-link active">Accueil</a>
+    <a href="#galerie" class="nav-link">Galerie</a>
+    <a href="#contact" class="nav-link">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+  <video class="hero-video" autoplay muted loop playsinline>
+    <source src="./media/demo-reel.mp4" type="video/mp4">
+  </video>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="eyebrow hero-eyebrow">Portfolio 2026</p>
+    <h1><span class="hero-firstname">Maëna</span><span class="hero-lastname">STUM.</span></h1>
+    <p class="hero-subtitle">3D GENERALIST <span>·</span> GAME ART</p>
+  </div>
+  
+  <span class="hero-index">01 / 03</span>
+</section>
+
+<section class="gallery-section" id="galerie">
+  <div class="gallery-background" aria-hidden="true">
+    <div class="glow glow-one"></div><div class="glow glow-two"></div><div class="glow glow-three"></div>
+  </div>
+  <div class="gallery-content">
+    <div class="section-heading">
+      <div><p class="eyebrow">Sélection de travaux 2026</p><h2>Mes <span>projets.</span></h2></div>
+      <p class="section-description">Personnages, univers et expérimentations 3D.</p>
+    </div>
+
+    <div class="project-showcase">
+    <div class="project-grid">
+      <button class="project-card active" type="button" data-project="warhammer" aria-pressed="true">
+        <div class="project-image"><img src="./media/projet/wharmmer/wharmmer.png" alt="Projet Warhammer"></div>
+        <div class="project-card-info"><div><h3>Warhammer 40K</h3><p>Character Sculpt</p></div></div>
+      </button>
+      <button class="project-card" type="button" data-project="woola" aria-pressed="false">
+        <div class="project-image"><img src="./media/projet/woola/woola.png" alt="Projet Woola"></div>
+        <div class="project-card-info"><div><h3>Woola</h3><p>Character Sculpt</p></div></div>
+      </button>
+      <button class="project-card" type="button" data-project="personnage" aria-pressed="false">
+        <div class="project-image"><img src="./media/projet/fille/face.png" alt="Projet personnage féminin"></div>
+        <div class="project-card-info"><div><h3>Personnage</h3><p>Character Art</p></div></div>
+      </button>
+      <button class="project-card" type="button" data-project="geant" aria-pressed="false">
+        <div class="project-image"><img src="./media/projet/woola/woola.png" alt="Visuel provisoire du projet Géant"></div>
+        <div class="project-card-info"><div><h3>Géant</h3><p>Projet à venir</p></div></div>
+      </button>
+    </div>
+
+    <div class="project-details">
+      <article class="project-panel active" data-panel="warhammer">
+        <div class="panel-intro">
+          <p class="panel-category">Character Sculpt</p>
+          <h3>Warhammer 40K</h3>
+          <p class="panel-description">Reproduction d'une guerrière inspirée de l'univers Warhammer 40K, réalisée en 3D.</p>
+          <div class="panel-information">
+            <div><span class="info-label">Année</span><span class="info-value">2026</span></div>
+            <div><span class="info-label">Travail réalisé</span><span class="info-value">Modélisation et texturing</span></div>
+          </div>
+          <div class="software-block"><span class="info-label">Logiciels utilisés</span>
+            <div class="software-list">
+              <div class="software-item"><img src="./media/logos/blender.svg" alt="Logo Blender"><span>Blender</span></div>
+              <div class="software-item"><img src="./media/logos/zbrush.svg" alt="Logo ZBrush"><span>ZBrush</span></div>
+              <div class="software-item"><img src="./media/logos/substance-painter.svg" alt="Logo Substance 3D Painter"><span>Substance 3D Painter</span></div>
+            </div>
+          </div>
+          <div class="panel-tags"><span>Character Sculpt</span><span>Modeling</span><span>Texturing</span></div>
+        </div>
+        <div class="panel-visual">
+          <p class="visual-label">Présentation vidéo</p>
+          <div class="project-main-media panel-media"><video controls muted loop playsinline preload="metadata"><source src="./media/projet/wharmmer/wharmmer_video.mov" type="video/quicktime"></video></div>
+        </div>
+      </article>
+
+      <article class="project-panel" data-panel="woola" hidden>
+        <div class="panel-intro">
+      <p class="panel-category">Character Sculpt</p>
+      <h3>Woola</h3>
+      <p class="panel-description">Reproduction d'un personnage inspiré de l'univers de Woola, réalisée en 3D.</p>
+      <div class="software-block"><span class="info-label">Logiciels utilisés</span>
+            <div class="software-list">
+              <div class="software-item"><img src="./media/logos/zbrush.svg" alt="Logo ZBrush"><span>ZBrush</span></div>
+              <div class="software-item"><img src="./media/logos/substance-painter.svg" alt="Logo Substance 3D Painter"><span>Substance 3D Painter</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="panel-visual">
+              <div class="project-main-media"><img class="project-main-image" src="./media/projet/woola/woola.png" alt="Woola - vue principale"></div>
+              <div class="project-detail-thumbnails"><button class="project-detail-thumb active" type="button" data-src="./media/projet/woola/woola.png" data-alt="Woola - vue principale" aria-label="Vue principale du personnage"><img src="./media/projet/woola/woola.png" alt=""></button><button class="project-detail-thumb " type="button" data-src="./media/projet/woola/wolla3.png" data-alt="Woola - vue secondaire" aria-label="Vue secondaire"><img src="./media/projet/woola/wolla3.png" alt=""></button><button class="project-detail-thumb " type="button" data-src="./media/projet/woola/woola2.png" data-alt="Woola - détail du personnage" aria-label="Détails du modèle"><img src="./media/projet/woola/woola2.png" alt=""></button><button class="project-detail-thumb " type="button" data-src="./media/projet/woola/woola4.png" data-alt="Woola - vue complémentaire" aria-label="Vue complémentaire"><img src="./media/projet/woola/woola4.png" alt=""></button></div>
+            </div>
+      </article>
+
+      <article class="project-panel" data-panel="personnage" hidden>
+        <div class="panel-intro">
+      <p class="panel-category">Character Art</p>
+      <h3>Personnage</h3>
+      <p class="panel-description">Création d'un personnage féminin en 3D.</p>
+      <div class="software-block"><span class="info-label">Logiciels utilisés</span>
+            <div class="software-list">
+              <div class="software-item"><img src="./media/logos/blender.svg" alt="Logo Blender"><span>Blender</span></div>
+              <div class="software-item"><img src="./media/logos/zbrush.svg" alt="Logo ZBrush"><span>ZBrush</span></div>
+              <div class="software-item"><img src="./media/logos/marvelous-designer.svg" alt="Logo Marvelous Designer"><span>Marvelous Designer</span></div>
+              <div class="software-item"><img src="./media/logos/substance-designer.svg" alt="Logo Substance 3D Designer"><span>Substance 3D Designer</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="panel-visual">
+          <div class="project-main-media"><video controls muted loop playsinline preload="metadata"><source src="./media/projet/fille/0119-0250 copie.mp4" type="video/mp4"></video></div>
+          <div class="project-detail-thumbnails">
+            <button class="project-detail-thumb active" type="button" data-src="./media/projet/fille/face.png" data-alt="Personnage" aria-label="Image du projet"><img src="./media/projet/fille/face.png" alt=""></button>
+          </div>
+        </div>
+      </article>
+      <article class="project-panel" data-panel="geant" hidden>
+        <div class="panel-intro">
+      <p class="panel-category">Projet à venir</p>
+      <h3>Géant</h3>
+      <p class="panel-description">Présentation du projet à ajouter prochainement.</p>
+      
+    </div>
+<div class="panel-visual">
+          <div class="project-main-media"><img src="./media/projet/woola/woola.png" alt="Géant"></div>
+          <div class="project-detail-thumbnails">
+            <button class="project-detail-thumb active" type="button" data-src="./media/projet/woola/woola.png" data-alt="Géant" aria-label="Image du projet"><img src="./media/projet/woola/woola.png" alt=""></button>
+          </div>
+        </div>
+      </article>
+    </div>
+    </div>
+  </div>
+  
+</section>
+
+<section class="contact-section" id="contact">
+  <div class="contact-content">
+    <div class="contact-heading"><p class="eyebrow">Portfolio — Maëna STUM</p><h2>Contacts<span>.</span></h2></div>
+    <div class="contact-layout">
+      <div class="contact-profile">
+        <div class="contact-photo"><span>Photo à venir</span></div>
+        <div class="contact-intro"><h3>Maëna STUM</h3><p>Artiste 3D généraliste · Game Art</p><p class="contact-bio">Passionnée par la création de personnages et d'univers 3D.</p></div>
+      </div>
+      <div class="contact-information">
+        <div class="contact-item">
+          <span class="contact-label">E-mail</span>
+          <p id="email-placeholder">Adresse e-mail à ajouter</p>
+          <a id="email-link" class="email-link" href="#" hidden>Me contacter ↗</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Curriculum Vitae</span>
+          <p>Retrouvez mon parcours et mes compétences.</p>
+          <a class="cv-button" href="./media/CV_3D NOV26 copie.pdf" target="_blank" rel="noopener noreferrer">Télécharger mon CV <span>↗</span></a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Retrouvez-moi</span>
+          <div class="social-links">
+            <a href="https://user-9346326.artstation.com" target="_blank" rel="noopener noreferrer">ArtStation ↗</a>
+            <a href="https://fr.linkedin.com/in/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="contact-footer"><a href="#accueil" class="logo">Maëna <span>STUM.</span></a><p>© 2026 — Maëna STUM</p><a href="#accueil">Retour en haut ↑</a></div>
+  
+</section>
+</main>
+</body>
+</html>
